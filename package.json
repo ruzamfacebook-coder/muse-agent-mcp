@@ -1,0 +1,1 @@
+{"description":"Muse Agent MCP media generation queue server","name":"muse-agent-mcp","scripts":{"start":"HOST=0.0.0.0 python3 server.py"},"version":"1.0.0"}
