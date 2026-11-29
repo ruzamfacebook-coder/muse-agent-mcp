@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: muse-agent-mcp
+    env: python
+    plan: free
+    buildCommand: "true"
+    startCommand: "python server.py"
+    envVars:
+      - key: GATEWAY_KEY
+        sync: false
+      - key: PUBLIC_BASE
+        sync: false
